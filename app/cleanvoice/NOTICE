@@ -1,0 +1,4 @@
+本目录包含从 ModelScope ClearerVoice-Studio 提取并调整的 MossFormer2 SE 推理实现。
+原项目 https://github.com/modelscope/ClearerVoice-Studio
+原作者保留相关权利。本目录按 Apache License 2.0 分发，完整条款见同目录 LICENSE。
+本项目仅保留语音增强所需模块，并调整本地模型路径和调用方式。未收录预训练权重。

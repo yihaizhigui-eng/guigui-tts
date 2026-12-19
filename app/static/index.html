@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>龟龟TTS · 声音工作台</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="/static/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<aside class="rail">
+  <div class="brand">
+    <img src="/static/icon.svg" alt="" width="36" height="36">
+    <div><b>龟龟TTS</b><small>本地声音工作台</small></div>
+  </div>
+  <nav id="nav">
+    <a data-pages="tts">配音</a>
+    <a data-pages="mix seed">变声</a>
+    <a data-pages="voices train">声音</a>
+    <a data-pages="outputs">作品</a>
+  </nav>
+  <div class="rail-foot">
+    <a data-pages="settings">设置</a>
+    <a data-pages="help">帮助</a>
+  </div>
+</aside>
+
+<main id="main"></main>
+
+<footer class="strip" id="strip">
+  <div class="meter" id="stripMeter" aria-hidden="true"></div>
+  <div class="strip-text" id="stripText">空闲</div>
+  <div class="strip-bar"><div id="stripBar"></div></div>
+  <button class="ghost small" id="stripCancel" hidden>取消</button>
+  <button class="ghost small" id="stripQuit" title="关掉龟龟TTS（引擎也会一起关）">退出</button>
+</footer>
+
+<div id="toast" role="status" aria-live="polite"></div>
+<script src="/static/app.js"></script>
+</body>
+</html>
